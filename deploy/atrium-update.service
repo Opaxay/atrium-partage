@@ -1,0 +1,8 @@
+[Unit]
+Description=Atrium - mise à jour automatique depuis GitHub (main)
+After=network-online.target
+
+[Service]
+Type=oneshot
+# Copie installée de deploy/auto-update.sh (install -m 755 deploy/auto-update.sh ~/.local/bin/atrium-update)
+ExecStart=%h/.local/bin/atrium-update

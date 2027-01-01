@@ -1,0 +1,16 @@
+{
+  "nom": "Alex",
+  "banque": "Ma banque",
+  "epargne": "Livret",
+  "masques": ["voiture", "atelier"],
+  "jours": { "1": "Cours", "2": "Cours" },
+  "claude": { "actif": false },
+  "fichiers": { "racine": "~/Atrium/Fichiers", "modifiables": ["Documents"], "notes": "Documents/Notes" },
+  "disques": [
+    { "nom": "Système", "point": "/", "min": 0.1 }
+  ],
+  "services": [
+    { "id": "photos", "nom": "Immich", "type": "docker", "cible": "immich_server", "url": "http://127.0.0.1:2283/api/server/ping", "port": 2283 },
+    { "id": "sauvegarde", "nom": "Sauvegarde", "type": "minuterie", "cible": "sauvegarde" }
+  ]
+}

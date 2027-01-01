@@ -1,0 +1,19 @@
+node_modules/
+__pycache__/
+.DS_Store
+*.bak*
+*.orig
+*.log
+
+# Propre à chaque machine, ne jamais publier
+.app-token
+.env
+*.key
+*.token
+config.json
+secrets*.json
+*.csv
+*.ics
+/data/
+/Argent/
+/Agenda/
